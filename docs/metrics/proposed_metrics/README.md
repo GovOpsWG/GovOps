@@ -1,7 +1,5 @@
-# Proposed Metrics 
+# Proposed Metrics
 
-> Work in progress. This folder is part of a proposed document structure; it does not assign an official status to existing metric discussions.
+Proposed metrics have a documented calculation and are open for evaluation. The [metrics overview](../README.md#metrics-by-layer) links each **Proposed** entry to its definition and originating discussion.
 
-No metric definitions have been added here yet. The intention is to keep one document per proposed metric, with its definition, evidence requirements and discussion link.
-
-See the [metrics overview](../README.md) and [draft development process](../metric_development/acceptance_process_and_criteria.md).
+The [definition template](../metric_development/definition_template.md) describes the information needed for a proposal. The [acceptance process](../metric_development/acceptance_process_and_criteria.md) explains how to test the calculation, record findings and seek a separate approval decision.
