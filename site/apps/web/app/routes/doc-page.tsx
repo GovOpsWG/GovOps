@@ -81,6 +81,17 @@ export default function DocPage({ loaderData }: Route.ComponentProps) {
         {/* Built at build time by @govops/content from Markdown in this repository. */}
         <div className="doc-body mt-10" dangerouslySetInnerHTML={{ __html: page.html }} />
 
+        {page.route === "/docs/metrics/proposed_metrics" ? (
+          <p className="mt-8 text-sm">
+            <Link
+              to="/metrics/calculator"
+              className="text-[var(--ink-muted)] underline underline-offset-4"
+            >
+              Try the metrics calculator (preview)
+            </Link>
+          </p>
+        ) : null}
+
         {previous || next ? (
           <nav
             aria-label="Documents"

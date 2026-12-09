@@ -7,6 +7,7 @@ export default [
       index("routes/doc-page.tsx", { id: "docs-index" }),
       route("*", "routes/doc-page.tsx", { id: "docs-page" }),
     ]),
+    route("metrics/calculator", "routes/metrics-calculator.tsx"),
     route("releases", "routes/releases.tsx"),
     route("search", "routes/search.tsx"),
     route("*", "routes/not-found.tsx", { id: "catch-all" }),
