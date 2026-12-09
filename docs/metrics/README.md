@@ -49,13 +49,15 @@ No approved definitions are listed in this draft. Approved metrics have a record
 
 ## Proposed Metrics
 
-No definitions have been placed in this stage in this draft. Proposed metrics have a documented definition under review in [proposed_metrics](proposed_metrics/README.md).
+Definitions in [Proposed Metrics](proposed_metrics/README.md) are open for evaluation. The [list by layer](#metrics-by-layer) links each proposed metric to its definition and discussion. Approval requires a separate working-group decision.
 
 ## Pre-proposed Metrics
 
 Ideas begin in [GitHub Discussions](https://github.com/GovOpsWG/GovOps/discussions), where participants explore the benefit, definition, available evidence and open questions. Under this proposed workflow, a discussion title containing “Proposed Metric” does not by itself establish promotion to the Proposed stage.
 
-Pre-proposed metrics are grouped below by the GovOps layer they measure: Identity, Access, Observability, and Governance.
+## Metrics by layer
+
+Entries with a **Proposed** label have a definition under review. All other entries remain **Pre-proposed**.
 
 ### Identity Metrics
 
@@ -89,11 +91,11 @@ No GitHub discussion yet. [Propose one](https://github.com/GovOpsWG/GovOps/discu
 
 ### Governance Metrics
 
-#### Autonomy Dividend (AD)
+#### Automated Compliance Dividend (ACD)
 
-Estimated money saved by automating compliance work, including internal and audit resources. It can inform investment decisions about compliance automation. The baseline, estimation method and treatment of remaining operating costs still need definition.
+**Proposed** · [Definition](proposed_metrics/automated_compliance_dividend.md) · [Discussion #37](https://github.com/GovOpsWG/GovOps/discussions/37)
 
-[AD discussion #37](https://github.com/GovOpsWG/GovOps/discussions/37)
+Estimated value released by automating comparable compliance work after remaining review, audit fees and the attributable GovOps investment. Report the change in recurring cash payments separately.
 
 ## Metric Development
 
