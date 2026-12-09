@@ -49,13 +49,15 @@ No approved definitions are listed in this draft. Approved metrics have a record
 
 ## Proposed Metrics
 
-No definitions have been placed in this stage in this draft. Proposed metrics have a documented definition under review in [proposed_metrics](proposed_metrics/README.md).
+Definitions in [Proposed Metrics](proposed_metrics/README.md) are open for evaluation. The [list by layer](#metrics-by-layer) links each proposed metric to its definition and discussion. Approval requires a separate working-group decision.
 
 ## Pre-proposed Metrics
 
 Ideas begin in [GitHub Discussions](https://github.com/GovOpsWG/GovOps/discussions), where participants explore the benefit, definition, available evidence and open questions. Under this proposed workflow, a discussion title containing “Proposed Metric” does not by itself establish promotion to the Proposed stage.
 
-Pre-proposed metrics are grouped below by the GovOps layer they measure: Identity, Access, Observability, and Governance.
+## Metrics by layer
+
+Entries with a **Proposed** label have a definition under review. All other entries remain **Pre-proposed**.
 
 ### Identity Metrics
 
@@ -69,9 +71,9 @@ The share of invocations authenticated asymmetrically among invocations with a k
 
 #### Mean Time to Update Policy (MTUP)
 
-The time between a governance decision and its enforcement at the point of action. It can reveal how quickly an organization can put revised operating rules into practice. The start and end events need definition, with results separated by relevant application types.
+**Proposed** · [Definition](proposed_metrics/mean_time_to_update_policy.md) · [Discussion #35](https://github.com/GovOpsWG/GovOps/discussions/35)
 
-[MTUP discussion #35](https://github.com/GovOpsWG/GovOps/discussions/35)
+The time from final approval to confirmed enforcement at every required target. Report the mean alongside the share of changes confirmed within the same follow-up period.
 
 ### Observability Metrics
 
